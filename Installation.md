@@ -10,7 +10,7 @@ With either installation method, it is recommended (but not necessary) to use [v
 The easiest way to acquire BiblioPixel is using [pip](http://pip.readthedocs.org/en/latest/installing.html). If you don't already have pip the easiest way is to download and run [get-pip.py](https://bootstrap.pypa.io/get-pip.py). Then install BiblioPixel as follows:
 
 ```
-sudo pip install BiblioPixel
+sudo pip install BiblioPixel<3.0
 #sudo not needed on Windows
 ```
 
